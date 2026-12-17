@@ -51,6 +51,7 @@ h2 { font-size: 1.4rem; margin: 0 0 12px; }
 .more { font-weight: 600; color: var(--brand); }
 .soon ul, .features { padding-left: 20px; }
 .soon li, .features li { margin-bottom: 8px; }
+a.pill { text-decoration: none; }
 .pill {
   display: inline-block; background: var(--tint); color: var(--brand);
   border-radius: 999px; padding: 6px 14px; font-size: .9rem; font-weight: 600;
